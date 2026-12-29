@@ -1,6 +1,7 @@
 # Locale
 
 ## Status
+<sub><sup>2026-12-29</sup></sub>
 ```sh
 localectl status
 '
