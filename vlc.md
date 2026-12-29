@@ -3,7 +3,7 @@
 
 ## Installing
 ```sh
-sudo pacman -Su vlc vlc-plugins-all
+sudo pacman -Su vlc vlc-plugins-all vlc-plugin-upnp
 ```
 
 ## Debug
